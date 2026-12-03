@@ -30,11 +30,11 @@
 ---
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2](https://github.com/cj-mills/machine-setup/issues/2) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
-2. ❗ Opened issue [#1](https://github.com/cj-mills/machine-setup/issues/1) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
-3. 🗣 Commented on [#47](https://github.com/cj-mills/christianjmills/issues/47#issuecomment-2646556953) in [cj-mills/christianjmills](https://github.com/cj-mills/christianjmills)
-4. 🗣 Commented on [#46](https://github.com/cj-mills/christianjmills/issues/46#issuecomment-2646544874) in [cj-mills/christianjmills](https://github.com/cj-mills/christianjmills)
-5. 🗣 Commented on [#38](https://github.com/cj-mills/christianjmills/issues/38#issuecomment-2614605138) in [cj-mills/christianjmills](https://github.com/cj-mills/christianjmills)
+1. ❗ Opened issue [#8](https://github.com/cj-mills/machine-setup/issues/8) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+2. 🎉 Merged PR [#7](https://github.com/cj-mills/machine-setup/pull/7) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+3. 💪 Opened PR [#7](https://github.com/cj-mills/machine-setup/pull/7) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+4. ❌ Closed PR [#6](https://github.com/cj-mills/machine-setup/pull/6) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+5. 🎉 Merged PR [#5](https://github.com/cj-mills/machine-setup/pull/5) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
 <!--END_SECTION:activity-->
 
 ---
