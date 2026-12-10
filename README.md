@@ -30,11 +30,11 @@
 ---
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/cj-mills/procedural-map-generation-notes/pull/5) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-2. 💪 Opened PR [#5](https://github.com/cj-mills/procedural-map-generation-notes/pull/5) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-3. ❗ Opened issue [#4](https://github.com/cj-mills/procedural-map-generation-notes/issues/4) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-4. ❗ Opened issue [#3](https://github.com/cj-mills/procedural-map-generation-notes/issues/3) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-5. ℹ️ Labeled issue [#4](https://github.com/cj-mills/procedural-map-generation-notes/issues/4) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
+1. 🎉 Merged PR [#10](https://github.com/cj-mills/machine-setup/pull/10) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+2. 💪 Opened PR [#10](https://github.com/cj-mills/machine-setup/pull/10) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+3. ❗ Opened issue [#9](https://github.com/cj-mills/machine-setup/issues/9) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+4. ℹ️ Labeled issue [#9](https://github.com/cj-mills/machine-setup/issues/9) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
+5. ℹ️ Labeled issue [#9](https://github.com/cj-mills/machine-setup/issues/9) in [cj-mills/machine-setup](https://github.com/cj-mills/machine-setup)
 <!--END_SECTION:activity-->
 
 ---
