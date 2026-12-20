@@ -30,10 +30,10 @@
 ---
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/cj-mills/procedural-map-generation-notes/pull/5) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-2. 💪 Opened PR [#5](https://github.com/cj-mills/procedural-map-generation-notes/pull/5) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-3. ❗ Opened issue [#4](https://github.com/cj-mills/procedural-map-generation-notes/issues/4) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
-4. ❗ Opened issue [#3](https://github.com/cj-mills/procedural-map-generation-notes/issues/3) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
+1. ❗ Opened issue [#4](https://github.com/cj-mills/procedural-map-generation-notes/issues/4) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
+2. ❗ Opened issue [#3](https://github.com/cj-mills/procedural-map-generation-notes/issues/3) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
+3. ℹ️ Labeled issue [#4](https://github.com/cj-mills/procedural-map-generation-notes/issues/4) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
+4. ℹ️ Labeled issue [#3](https://github.com/cj-mills/procedural-map-generation-notes/issues/3) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
 5. ℹ️ Labeled issue [#4](https://github.com/cj-mills/procedural-map-generation-notes/issues/4) in [cj-mills/procedural-map-generation-notes](https://github.com/cj-mills/procedural-map-generation-notes)
 <!--END_SECTION:activity-->
 
